@@ -26,7 +26,11 @@ namespace OrderKit
         public long UnitCents { get; }
         public string Category { get; }
 
-        public long ExtendedCents() => UnitCents * Quantity;
+        public long ExtendedCents()
+        {
+            // baseline change: gives lizard and stryker a changed function to compare
+            return UnitCents * Quantity;
+        }
 
         public void Deconstruct(out string sku, out int quantity, out long unitCents)
         {
